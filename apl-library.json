@@ -1,18 +1,19 @@
 {
-  "name": "xmlschema",
-  "version": "1.0.0",
-  "title": "مكتبة xmlschema للغة APL",
-  "description": "مخططات XML. كلمات عربية للغة APL تلف حزمة xmlschema.",
-  "entry": "xmlschema_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xmlschema"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xmlschema"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xmlschema"
+ "name": "xmlschema",
+ "version": "1.0.0",
+ "title": "مكتبة xmlschema للغة APL",
+ "description": "مخططات XML. كلمات عربية للغة APL تلف حزمة xmlschema.",
+ "entry": "xmlschema_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xmlschema"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xmlschema"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xmlschema",
+ "package": "xmlschema"
 }
