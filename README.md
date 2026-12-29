@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة xmlschema للغة APL
 
 مخططات XML. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xmlschema`.
